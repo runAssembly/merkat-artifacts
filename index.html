@@ -1,0 +1,161 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Merkat — Example Artifacts</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#f6f3ec;--paper:#fffdf8;--ink:#1b1a17;--muted:#8a8578;--faint:#a8a293;--gold:#c69a4e;--gold-deep:#a97f36;--hair:rgba(27,26,23,.10);--hair2:rgba(27,26,23,.06);--green:#3f6d46}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--cream);color:var(--ink);font-family:'Inter',-apple-system,system-ui,sans-serif;-webkit-font-smoothing:antialiased;padding:34px 14px 90px;line-height:1.55}
+.serif{font-family:'Instrument Serif',Georgia,serif;font-weight:400}
+.wrap{max-width:660px;margin:0 auto}
+.lead h1{font-size:1.7rem;margin-bottom:4px}
+.lead .sub{color:var(--muted);font-size:.9rem;margin-bottom:14px}
+.rules{background:#fff;border:1px solid var(--hair);border-radius:12px;padding:14px 16px;font-size:.82rem;color:#443f37;margin-bottom:30px}
+.rules b{color:var(--ink)}
+.rules .r{margin-bottom:5px}
+
+/* ---- shared artifact "letterhead" system ---- */
+.doc{background:var(--paper);border:1px solid var(--hair);border-radius:14px;overflow:hidden;margin-bottom:26px;
+  box-shadow:0 8px 30px -18px rgba(120,90,40,.4)}
+.doc .band{height:4px;background:linear-gradient(90deg,var(--gold-deep),var(--gold),#e8c98a,var(--gold))}
+.doc .inner{padding:26px 28px 24px}
+.doc .head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;margin-bottom:20px}
+.brand{display:flex;align-items:center;gap:9px}
+.mark{width:30px;height:30px;border-radius:8px;background:linear-gradient(160deg,#d9ad5e,#b6863a);display:flex;align-items:center;justify-content:center;box-shadow:0 1px 3px rgba(0,0,0,.15);flex:0 0 auto}
+.mark svg{width:19px;height:19px}
+.brand .biz{font-weight:700;font-size:.98rem;line-height:1.1}
+.brand .by{font-size:.7rem;color:var(--faint)}
+.doctype{text-align:right}
+.doctype .t{font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-deep);font-weight:700}
+.doctype .num{font-size:.8rem;color:var(--muted);margin-top:2px}
+.title{font-size:1.55rem;line-height:1.15;margin-bottom:3px}
+.meta{color:var(--muted);font-size:.85rem;margin-bottom:18px}
+.meta b{color:#4a453c;font-weight:600}
+table{width:100%;border-collapse:collapse;font-size:.86rem;margin:4px 0 8px}
+th{text-align:left;font-size:.6rem;letter-spacing:.1em;text-transform:uppercase;color:var(--faint);font-weight:700;padding:0 6px 7px 0;border-bottom:1px solid var(--ink)}
+th.r,td.r{text-align:right;padding-right:0}
+td{padding:9px 6px 9px 0;border-bottom:1px solid var(--hair2);color:#3d3a33;vertical-align:top}
+td .s{display:block;color:var(--faint);font-size:.78rem}
+.tot{display:flex;justify-content:space-between;padding:5px 0;font-size:.88rem;color:#4a453c}
+.tot.grand{border-top:1.5px solid var(--ink);margin-top:6px;padding-top:10px;font-size:1.05rem;font-weight:700;color:var(--ink)}
+.tot .g{color:var(--gold-deep)}
+.terms{background:#f4efe4;border-radius:8px;padding:12px 14px;font-size:.8rem;color:#5c564b;margin-top:16px}
+.terms b{color:var(--ink)}
+.foot{display:flex;justify-content:space-between;align-items:center;margin-top:20px;padding-top:12px;border-top:1px solid var(--hair2);font-size:.72rem;color:var(--faint)}
+.foot .agent{color:var(--gold-deep);font-weight:600}
+.pill{display:inline-block;font-size:.68rem;font-weight:600;padding:3px 9px;border-radius:20px}
+.pill.paid{color:var(--green);background:#e4efe3}.pill.due{color:#8a6a1e;background:#f2e8cf}
+/* books mini-bars */
+.cat{display:flex;align-items:center;gap:10px;margin:9px 0;font-size:.85rem}
+.cat .lbl{width:110px;color:#4a453c}.cat .bar{flex:1;height:8px;border-radius:4px;background:#eee6d6;overflow:hidden}
+.cat .bar i{display:block;height:100%;border-radius:4px;background:linear-gradient(90deg,var(--gold),var(--gold-deep))}
+.cat .amt{width:78px;text-align:right;color:#3d3a33;font-variant-numeric:tabular-nums}
+.big{display:flex;gap:14px;margin:6px 0 16px;flex-wrap:wrap}
+.stat{flex:1;min-width:120px;background:#f4efe4;border-radius:10px;padding:12px 14px}
+.stat .k{font-size:.64rem;letter-spacing:.1em;text-transform:uppercase;color:var(--faint);font-weight:700}
+.stat .v{font-size:1.3rem;font-weight:700;margin-top:2px}
+.stat .v.pos{color:var(--green)}
+@media(max-width:560px){.doc .inner{padding:20px 18px}.title{font-size:1.3rem}}
+</style></head><body><div class="wrap">
+
+<div class="lead">
+<h1 class="serif">example artifacts</h1>
+<div class="sub">three different outputs, one consistent merkat system · this is the proposed design rule</div>
+</div>
+
+<div class="rules">
+<div class="r"><b>the artifact design rule (proposed, lock this):</b></div>
+<div class="r">• every output shares one letterhead: the gold band, the merkat mark + the business name, a doc-type label, and a footer signed by the agent that made it.</div>
+<div class="r">• one palette (cream + gold + ink), one type pairing (Instrument Serif titles, Inter body), tabular numbers for money.</div>
+<div class="r">• the user's own business is the brand on the front; "made by your merkat" sits quietly in the footer. so a contractor's quote looks like a polished doc from THEIR company, not a generic ai export.</div>
+<div class="r">• same skeleton, any content type. below: a quote, a books summary, and a gig invoice, all clearly one family.</div>
+</div>
+
+<!-- ARTIFACT 1 — contractor estimate -->
+<div class="doc">
+  <div class="band"></div>
+  <div class="inner">
+    <div class="head">
+      <div class="brand">
+        <span class="mark"><svg viewBox="0 0 24 24" fill="none"><path d="M8 20c0-3 1-5 1-8 0-2-1-3-1-5 0-1.5 1.2-3 3-3s3 1.5 3 3c0 2-1 3-1 5 0 3 1 5 1 8" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/><circle cx="10.4" cy="5.5" r=".9" fill="#fff"/><circle cx="13.6" cy="5.5" r=".9" fill="#fff"/></svg></span>
+        <div><div class="biz">Coastal Deck &amp; Rail</div><div class="by">Squamish, BC · (604) 555-0148</div></div>
+      </div>
+      <div class="doctype"><div class="t">Estimate</div><div class="num">EST-2048 · 24 Jul 2026</div></div>
+    </div>
+    <div class="title serif">Cedar deck rebuild — 320 sq ft</div>
+    <div class="meta">for <b>the Henderson residence</b> · 44 Marine Dr · valid 30 days</div>
+    <table>
+      <thead><tr><th>Item</th><th class="r">Qty</th><th class="r">Rate</th><th class="r">Amount</th></tr></thead>
+      <tbody>
+        <tr><td>Western red cedar decking<span class="s">5/4 x 6, premium</span></td><td class="r">340 lf</td><td class="r">$4.20</td><td class="r">$1,428</td></tr>
+        <tr><td>Framing + hardware<span class="s">joists, hangers, footings</span></td><td class="r">1</td><td class="r">$980</td><td class="r">$980</td></tr>
+        <tr><td>Demolition &amp; haul-away<span class="s">old deck removal</span></td><td class="r">1</td><td class="r">$640</td><td class="r">$640</td></tr>
+        <tr><td>Labor<span class="s">framing + install, 3 days</span></td><td class="r">42 hr</td><td class="r">$75</td><td class="r">$3,150</td></tr>
+      </tbody>
+    </table>
+    <div class="tot"><span>Subtotal</span><span>$6,198.00</span></div>
+    <div class="tot"><span>GST (5%)</span><span>$309.90</span></div>
+    <div class="tot grand"><span>Total</span><span class="g">$6,507.90</span></div>
+    <div class="terms"><b>Terms:</b> 40% deposit ($2,603) to book, balance on completion. Estimated start Aug 11, ~3 working days weather permitting. Reply <b>yes</b> to this text and your Merkat will send the deposit link and hold the dates.</div>
+    <div class="foot"><span>Coastal Deck &amp; Rail</span><span>drafted by <span class="agent">Footy · your Merkat</span></span></div>
+  </div>
+</div>
+
+<!-- ARTIFACT 2 — monthly books summary -->
+<div class="doc">
+  <div class="band"></div>
+  <div class="inner">
+    <div class="head">
+      <div class="brand">
+        <span class="mark"><svg viewBox="0 0 24 24" fill="none"><path d="M8 20c0-3 1-5 1-8 0-2-1-3-1-5 0-1.5 1.2-3 3-3s3 1.5 3 3c0 2-1 3-1 5 0 3 1 5 1 8" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/><circle cx="10.4" cy="5.5" r=".9" fill="#fff"/><circle cx="13.6" cy="5.5" r=".9" fill="#fff"/></svg></span>
+        <div><div class="biz">Bloom Café</div><div class="by">Mount Pleasant · owner: Priya</div></div>
+      </div>
+      <div class="doctype"><div class="t">Monthly Summary</div><div class="num">June 2026</div></div>
+    </div>
+    <div class="title serif">June was your best month yet</div>
+    <div class="meta">revenue up <b>+14%</b> vs May · net margin <b>19%</b></div>
+    <div class="big">
+      <div class="stat"><div class="k">Revenue</div><div class="v">$38,420</div></div>
+      <div class="stat"><div class="k">Expenses</div><div class="v">$31,110</div></div>
+      <div class="stat"><div class="k">Net profit</div><div class="v pos">$7,310</div></div>
+    </div>
+    <div style="font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;color:var(--faint);font-weight:700;margin:6px 0 4px">Where the money went</div>
+    <div class="cat"><span class="lbl">Ingredients</span><span class="bar"><i style="width:46%"></i></span><span class="amt">$14,300</span></div>
+    <div class="cat"><span class="lbl">Wages</span><span class="bar"><i style="width:34%"></i></span><span class="amt">$10,600</span></div>
+    <div class="cat"><span class="lbl">Rent</span><span class="bar"><i style="width:13%"></i></span><span class="amt">$4,100</span></div>
+    <div class="cat"><span class="lbl">Utilities + misc</span><span class="bar"><i style="width:7%"></i></span><span class="amt">$2,110</span></div>
+    <div class="terms"><b>Ledger noticed:</b> your supplier for oat milk raised prices 3 weeks running (+$340 this month). Want me to price two alternatives and draft the switch? Also, 6 invoices totaling $2,180 are unpaid past 30 days — reply <b>chase</b> and I'll send reminders.</div>
+    <div class="foot"><span>Bloom Café · books</span><span>prepared by <span class="agent">Ledger · your Merkat</span></span></div>
+  </div>
+</div>
+
+<!-- ARTIFACT 3 — DJ gig invoice / booking -->
+<div class="doc">
+  <div class="band"></div>
+  <div class="inner">
+    <div class="head">
+      <div class="brand">
+        <span class="mark"><svg viewBox="0 0 24 24" fill="none"><path d="M8 20c0-3 1-5 1-8 0-2-1-3-1-5 0-1.5 1.2-3 3-3s3 1.5 3 3c0 2-1 3-1 5 0 3 1 5 1 8" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/><circle cx="10.4" cy="5.5" r=".9" fill="#fff"/><circle cx="13.6" cy="5.5" r=".9" fill="#fff"/></svg></span>
+        <div><div class="biz">UptownBoyz</div><div class="by">DJ &amp; events · bookings</div></div>
+      </div>
+      <div class="doctype"><div class="t">Booking · Invoice</div><div class="num">INV-0312 · 24 Jul 2026</div></div>
+    </div>
+    <div class="title serif">Rooftop Summer Series</div>
+    <div class="meta">for <b>Level Six Events</b> · Sat 16 Aug 2026 · set 9pm–1am</div>
+    <table>
+      <thead><tr><th>Item</th><th class="r">Amount</th></tr></thead>
+      <tbody>
+        <tr><td>4-hour DJ set<span class="s">rooftop, ~250 guests</span></td><td class="r">$1,600</td></tr>
+        <tr><td>Sound + booth rental<span class="s">2x tops, sub, controller</span></td><td class="r">$450</td></tr>
+        <tr><td>Travel + setup</td><td class="r">$150</td></tr>
+      </tbody>
+    </table>
+    <div class="tot"><span>Total</span><span>$2,200.00</span></div>
+    <div class="tot"><span>Deposit received <span class="pill paid">paid</span></span><span>– $700.00</span></div>
+    <div class="tot grand"><span>Balance due <span class="pill due">on the night</span></span><span class="g">$1,500.00</span></div>
+    <div class="terms"><b>Locked in.</b> Deposit received 24 Jul, dates held. Your Merkat added it to the calendar, sent Level Six the confirmation, and will text you the load-in details 48h before. Reply <b>rider</b> to attach your tech + hospitality rider.</div>
+    <div class="foot"><span>UptownBoyz</span><span>handled by <span class="agent">your Merkat</span></span></div>
+  </div>
+</div>
+
+</div></body></html>
